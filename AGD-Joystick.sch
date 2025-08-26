@@ -1,0 +1,543 @@
+EESchema Schematic File Version 4
+LIBS:AGD-Joystick-cache
+EELAYER 29 0
+EELAYER END
+$Descr A4 11693 8268
+encoding utf-8
+Sheet 1 1
+Title "Atom AGD Joystick interface"
+Date "2025-08-26"
+Rev "1.0"
+Comp ""
+Comment1 ""
+Comment2 ""
+Comment3 ""
+Comment4 ""
+$EndDescr
+$Comp
+L Connector_Generic:Conn_02x10_Odd_Even J2
+U 1 1 6896C483
+P 8100 2150
+F 0 "J2" H 8150 1517 50  0000 C CNN
+F 1 "Conn_02x10_Odd_Even" H 8150 1516 50  0001 C CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_2x10_P2.54mm_Vertical" H 8100 2150 50  0001 C CNN
+F 3 "~" H 8100 2150 50  0001 C CNN
+	1    8100 2150
+	-1   0    0    1   
+$EndComp
+Text Label 7800 1750 2    50   ~ 0
+RnW
+Text Label 7800 2150 2    50   ~ 0
+5V
+Text Label 7800 2250 2    50   ~ 0
+D0
+Text Label 7800 2350 2    50   ~ 0
+D2
+Text Label 7800 2450 2    50   ~ 0
+nB400
+Text Label 7800 2550 2    50   ~ 0
+D5
+Text Label 8300 1950 0    50   ~ 0
+D7
+Text Label 8300 2050 0    50   ~ 0
+Gnd
+Text Label 8300 2250 0    50   ~ 0
+D3
+Text Label 8300 2350 0    50   ~ 0
+D1
+Text Label 8300 2450 0    50   ~ 0
+D4
+Text Label 8300 2550 0    50   ~ 0
+D6
+Wire Wire Line
+	7800 2250 6500 2250
+Wire Wire Line
+	6500 2250 6500 1650
+Wire Wire Line
+	6500 1650 5650 1650
+Wire Wire Line
+	7800 2350 6300 2350
+Wire Wire Line
+	6300 2350 6300 1850
+Wire Wire Line
+	6300 1850 5650 1850
+Wire Wire Line
+	5650 1750 6400 1750
+Wire Wire Line
+	6400 1750 6400 2750
+Wire Wire Line
+	6400 2750 8950 2750
+Wire Wire Line
+	8950 2750 8950 2350
+Wire Wire Line
+	8950 2350 8300 2350
+Wire Wire Line
+	8300 2250 9050 2250
+Wire Wire Line
+	9050 2250 9050 2850
+Wire Wire Line
+	9050 2850 6200 2850
+Wire Wire Line
+	6200 2850 6200 1950
+Wire Wire Line
+	6200 1950 5650 1950
+Wire Wire Line
+	8300 2450 8850 2450
+Wire Wire Line
+	8850 2450 8850 2950
+Wire Wire Line
+	8850 2950 6100 2950
+Wire Wire Line
+	6100 2950 6100 2050
+Wire Wire Line
+	6100 2050 5650 2050
+Wire Wire Line
+	7800 2550 6000 2550
+Wire Wire Line
+	6000 2550 6000 2150
+Wire Wire Line
+	6000 2150 5650 2150
+Wire Wire Line
+	8300 2550 8750 2550
+Wire Wire Line
+	8750 2550 8750 3050
+Wire Wire Line
+	8750 3050 5900 3050
+Wire Wire Line
+	5900 3050 5900 2250
+Wire Wire Line
+	5900 2250 5650 2250
+Wire Wire Line
+	8300 1950 9150 1950
+Wire Wire Line
+	9150 1950 9150 3150
+Wire Wire Line
+	9150 3150 5800 3150
+Wire Wire Line
+	5800 3150 5800 2350
+Wire Wire Line
+	5800 2350 5650 2350
+Wire Wire Line
+	7550 2450 7800 2450
+Wire Wire Line
+	7800 1750 7450 1750
+Wire Wire Line
+	4550 2550 4650 2550
+Wire Wire Line
+	7450 4200 5650 4200
+Wire Wire Line
+	7450 1750 7450 4200
+$Comp
+L 74xx:74LS139 U1
+U 1 1 68989644
+P 5150 4300
+F 0 "U1" H 5400 3950 50  0000 C CNN
+F 1 "74LS139" H 4950 3950 50  0000 C CNN
+F 2 "Package_DIP:DIP-16_W7.62mm_LongPads" H 5150 4300 50  0001 C CNN
+F 3 "http://www.ti.com/lit/gpn/sn74LS139" H 5150 4300 50  0001 C CNN
+	1    5150 4300
+	-1   0    0    -1  
+$EndComp
+$Comp
+L 74xx:74LS139 U1
+U 2 1 6898BC79
+P 4500 7000
+F 0 "U1" H 4250 6650 50  0000 C CNN
+F 1 "74LS139" H 4700 6650 50  0000 C CNN
+F 2 "Package_DIP:DIP-16_W7.62mm_LongPads" H 4500 7000 50  0001 C CNN
+F 3 "http://www.ti.com/lit/gpn/sn74LS139" H 4500 7000 50  0001 C CNN
+	2    4500 7000
+	1    0    0    -1  
+$EndComp
+$Comp
+L 74xx:74LS139 U1
+U 3 1 6898C9C2
+P 5350 7050
+F 0 "U1" H 5150 6700 50  0000 L CNN
+F 1 "74LS139" V 5600 6800 50  0000 L CNN
+F 2 "Package_DIP:DIP-16_W7.62mm_LongPads" H 5350 7050 50  0001 C CNN
+F 3 "http://www.ti.com/lit/gpn/sn74LS139" H 5350 7050 50  0001 C CNN
+	3    5350 7050
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	4650 2650 4650 3250
+Wire Wire Line
+	4650 3250 7550 3250
+Wire Wire Line
+	7550 3250 7550 2450
+Text Label 8300 1750 0    50   ~ 0
+Phi2
+Wire Wire Line
+	8300 1750 9250 1750
+Wire Wire Line
+	9250 1750 9250 4300
+Wire Wire Line
+	5650 4300 9250 4300
+Wire Wire Line
+	4650 4500 4550 4500
+Wire Wire Line
+	4550 4500 4550 2550
+$Comp
+L power:GNDD #PWR011
+U 1 1 6899BD7C
+P 8600 2050
+F 0 "#PWR011" H 8600 1800 50  0001 C CNN
+F 1 "GNDD" H 8604 1895 50  0001 C CNN
+F 2 "" H 8600 2050 50  0001 C CNN
+F 3 "" H 8600 2050 50  0001 C CNN
+	1    8600 2050
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:GNDD #PWR06
+U 1 1 6899C786
+P 5150 2950
+F 0 "#PWR06" H 5150 2700 50  0001 C CNN
+F 1 "GNDD" H 5154 2795 50  0001 C CNN
+F 2 "" H 5150 2950 50  0001 C CNN
+F 3 "" H 5150 2950 50  0001 C CNN
+	1    5150 2950
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:GNDD #PWR07
+U 1 1 6899CC9D
+P 5650 4500
+F 0 "#PWR07" H 5650 4250 50  0001 C CNN
+F 1 "GNDD" H 5654 4345 50  0001 C CNN
+F 2 "" H 5650 4500 50  0001 C CNN
+F 3 "" H 5650 4500 50  0001 C CNN
+	1    5650 4500
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:GNDD #PWR04
+U 1 1 6899D4C5
+P 4650 2350
+F 0 "#PWR04" H 4650 2100 50  0001 C CNN
+F 1 "GNDD" H 4654 2195 50  0001 C CNN
+F 2 "" H 4650 2350 50  0001 C CNN
+F 3 "" H 4650 2350 50  0001 C CNN
+	1    4650 2350
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:GNDD #PWR09
+U 1 1 6899DC27
+P 5350 7550
+F 0 "#PWR09" H 5350 7300 50  0001 C CNN
+F 1 "GNDD" H 5354 7395 50  0001 C CNN
+F 2 "" H 5350 7550 50  0001 C CNN
+F 3 "" H 5350 7550 50  0001 C CNN
+	1    5350 7550
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:GNDD #PWR03
+U 1 1 6899E581
+P 4000 7450
+F 0 "#PWR03" H 4000 7200 50  0001 C CNN
+F 1 "GNDD" H 4004 7295 50  0001 C CNN
+F 2 "" H 4000 7450 50  0001 C CNN
+F 3 "" H 4000 7450 50  0001 C CNN
+	1    4000 7450
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	4000 6900 4000 7000
+Connection ~ 4000 7000
+Wire Wire Line
+	4000 7000 4000 7200
+Connection ~ 4000 7200
+Wire Wire Line
+	4000 7200 4000 7450
+Wire Wire Line
+	5150 1350 5150 1100
+$Comp
+L power:VCC #PWR05
+U 1 1 689ACDFB
+P 5150 950
+F 0 "#PWR05" H 5150 800 50  0001 C CNN
+F 1 "VCC" H 5167 1123 50  0000 C CNN
+F 2 "" H 5150 950 50  0001 C CNN
+F 3 "" H 5150 950 50  0001 C CNN
+	1    5150 950 
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:VCC #PWR08
+U 1 1 689AEEAD
+P 5350 6550
+F 0 "#PWR08" H 5350 6400 50  0001 C CNN
+F 1 "VCC" H 5367 6723 50  0000 C CNN
+F 2 "" H 5350 6550 50  0001 C CNN
+F 3 "" H 5350 6550 50  0001 C CNN
+	1    5350 6550
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	8300 2050 8600 2050
+Wire Wire Line
+	7600 2150 7800 2150
+$Comp
+L Connector_Generic:Conn_02x05_Odd_Even J1
+U 1 1 689B7B6A
+P 1950 1050
+F 0 "J1" H 2000 1375 50  0000 C CNN
+F 1 "Conn_02x05_Odd_Even" H 2000 1376 50  0001 C CNN
+F 2 "Connector_IDC:IDC-Header_2x05_P2.54mm_Horizontal" H 1950 1050 50  0001 C CNN
+F 3 "~" H 1950 1050 50  0001 C CNN
+	1    1950 1050
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	1500 1650 1500 850 
+Wire Wire Line
+	1500 850  1750 850 
+Wire Wire Line
+	2950 1750 2950 850 
+Wire Wire Line
+	2950 850  2250 850 
+Wire Wire Line
+	1400 1850 1400 950 
+Wire Wire Line
+	1400 950  1750 950 
+Wire Wire Line
+	2850 1950 2850 950 
+Wire Wire Line
+	2850 950  2250 950 
+Wire Wire Line
+	1300 2050 1300 1050
+Wire Wire Line
+	1300 1050 1750 1050
+Wire Wire Line
+	2750 2150 2750 1050
+Wire Wire Line
+	2750 1050 2250 1050
+Wire Wire Line
+	1200 2250 1200 1150
+Wire Wire Line
+	1200 1150 1750 1150
+$Comp
+L power:VCC #PWR01
+U 1 1 689DC21B
+P 1750 1250
+F 0 "#PWR01" H 1750 1100 50  0001 C CNN
+F 1 "VCC" V 1650 1300 50  0000 L CNN
+F 2 "" H 1750 1250 50  0001 C CNN
+F 3 "" H 1750 1250 50  0001 C CNN
+	1    1750 1250
+	0    -1   -1   0   
+$EndComp
+$Comp
+L power:GNDD #PWR02
+U 1 1 689DD5E1
+P 2250 1350
+F 0 "#PWR02" H 2250 1100 50  0001 C CNN
+F 1 "GNDD" H 2254 1195 50  0001 C CNN
+F 2 "" H 2250 1350 50  0001 C CNN
+F 3 "" H 2250 1350 50  0001 C CNN
+	1    2250 1350
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	2250 1150 2250 1250
+Connection ~ 2250 1250
+Wire Wire Line
+	2250 1250 2250 1350
+$Comp
+L Device:C C2
+U 1 1 689EAA5F
+P 6200 7050
+F 0 "C2" H 6315 7096 50  0000 L CNN
+F 1 "100nF" H 6315 7005 50  0000 L CNN
+F 2 "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm" H 6238 6900 50  0001 C CNN
+F 3 "~" H 6200 7050 50  0001 C CNN
+	1    6200 7050
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:C C1
+U 1 1 689EC887
+P 5850 7050
+F 0 "C1" H 5965 7096 50  0000 L CNN
+F 1 "100nF" H 5965 7005 50  0000 L CNN
+F 2 "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm" H 5888 6900 50  0001 C CNN
+F 3 "~" H 5850 7050 50  0001 C CNN
+	1    5850 7050
+	1    0    0    -1  
+$EndComp
+NoConn ~ 4650 4200
+NoConn ~ 4650 4300
+NoConn ~ 4650 4400
+NoConn ~ 7800 1850
+NoConn ~ 7800 1950
+NoConn ~ 7800 2050
+NoConn ~ 8300 1850
+NoConn ~ 8300 2150
+NoConn ~ 8300 1650
+NoConn ~ 7800 1650
+NoConn ~ 5000 6900
+NoConn ~ 5000 7000
+NoConn ~ 5000 7100
+NoConn ~ 5000 7200
+Wire Wire Line
+	5350 7550 5850 7550
+Connection ~ 5350 7550
+Connection ~ 5850 7550
+Wire Wire Line
+	5850 7550 6200 7550
+Wire Wire Line
+	5850 7200 5850 7550
+Wire Wire Line
+	6200 7200 6200 7550
+Wire Wire Line
+	5350 6550 5850 6550
+Wire Wire Line
+	5850 6550 5850 6900
+Connection ~ 5350 6550
+Wire Wire Line
+	5850 6550 6200 6550
+Wire Wire Line
+	6200 6550 6200 6900
+Connection ~ 5850 6550
+$Comp
+L power:PWR_FLAG #FLG0101
+U 1 1 68A6DFF9
+P 6200 6550
+F 0 "#FLG0101" H 6200 6625 50  0001 C CNN
+F 1 "PWR_FLAG" H 6200 6723 50  0001 C CNN
+F 2 "" H 6200 6550 50  0001 C CNN
+F 3 "~" H 6200 6550 50  0001 C CNN
+	1    6200 6550
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:VCC #PWR010
+U 1 1 689AD953
+P 7600 2150
+F 0 "#PWR010" H 7600 2000 50  0001 C CNN
+F 1 "VCC" H 7617 2323 50  0000 C CNN
+F 2 "" H 7600 2150 50  0001 C CNN
+F 3 "" H 7600 2150 50  0001 C CNN
+	1    7600 2150
+	1    0    0    -1  
+$EndComp
+Connection ~ 6200 6550
+$Comp
+L power:PWR_FLAG #FLG0102
+U 1 1 68A74A48
+P 6200 7550
+F 0 "#FLG0102" H 6200 7625 50  0001 C CNN
+F 1 "PWR_FLAG" H 6200 7723 50  0001 C CNN
+F 2 "" H 6200 7550 50  0001 C CNN
+F 3 "~" H 6200 7550 50  0001 C CNN
+	1    6200 7550
+	-1   0    0    1   
+$EndComp
+Connection ~ 6200 7550
+$Comp
+L Device:R_Network08 RN1
+U 1 1 68A812D8
+P 3700 1350
+F 0 "RN1" H 4088 1396 50  0000 L CNN
+F 1 "8x4k7" H 4088 1305 50  0000 L CNN
+F 2 "Resistor_THT:R_Array_SIP9" V 4175 1350 50  0001 C CNN
+F 3 "http://www.vishay.com/docs/31509/csc.pdf" H 3700 1350 50  0001 C CNN
+	1    3700 1350
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	1200 2250 3900 2250
+Wire Wire Line
+	2750 2150 3800 2150
+Wire Wire Line
+	1300 2050 3700 2050
+Wire Wire Line
+	2850 1950 3600 1950
+Wire Wire Line
+	1400 1850 3500 1850
+Wire Wire Line
+	2950 1750 3400 1750
+Wire Wire Line
+	1500 1650 3300 1650
+Wire Wire Line
+	3300 1150 3300 1100
+Wire Wire Line
+	3300 1100 5150 1100
+Connection ~ 5150 1100
+Wire Wire Line
+	5150 1100 5150 950 
+Wire Wire Line
+	3300 1550 3300 1650
+Connection ~ 3300 1650
+Wire Wire Line
+	3300 1650 4650 1650
+Wire Wire Line
+	3400 1550 3400 1750
+Connection ~ 3400 1750
+Wire Wire Line
+	3400 1750 4650 1750
+Wire Wire Line
+	3500 1550 3500 1850
+Connection ~ 3500 1850
+Wire Wire Line
+	3500 1850 4650 1850
+Wire Wire Line
+	3600 1550 3600 1950
+Connection ~ 3600 1950
+Wire Wire Line
+	3600 1950 4650 1950
+Wire Wire Line
+	3700 1550 3700 2050
+Connection ~ 3700 2050
+Wire Wire Line
+	3700 2050 4650 2050
+Wire Wire Line
+	3800 1550 3800 2150
+Connection ~ 3800 2150
+Wire Wire Line
+	3800 2150 4650 2150
+Wire Wire Line
+	3900 1550 3900 2250
+Connection ~ 3900 2250
+Wire Wire Line
+	3900 2250 4650 2250
+NoConn ~ 4000 1550
+$Comp
+L 74xx:74LS541 U2
+U 1 1 68AED7DC
+P 5150 2150
+F 0 "U2" H 4900 2800 50  0000 C CNN
+F 1 "74LS541" H 5350 2800 50  0000 C CNN
+F 2 "Package_DIP:DIP-20_W7.62mm_LongPads" H 5150 2150 50  0001 C CNN
+F 3 "http://www.ti.com/lit/gpn/sn74LS541" H 5150 2150 50  0001 C CNN
+	1    5150 2150
+	1    0    0    -1  
+$EndComp
+$Comp
+L Mechanical:MountingHole H1
+U 1 1 68B1726C
+P 4600 8600
+F 0 "H1" H 4700 8600 50  0001 L CNN
+F 1 "MountingHole" H 4700 8555 50  0001 L CNN
+F 2 "MountingHole:MountingHole_2.2mm_M2" H 4600 8600 50  0001 C CNN
+F 3 "~" H 4600 8600 50  0001 C CNN
+	1    4600 8600
+	1    0    0    -1  
+$EndComp
+$Comp
+L Mechanical:MountingHole H2
+U 1 1 68B18C8B
+P 4600 8800
+F 0 "H2" H 4700 8800 50  0001 L CNN
+F 1 "MountingHole" H 4700 8755 50  0001 L CNN
+F 2 "MountingHole:MountingHole_2.2mm_M2" H 4600 8800 50  0001 C CNN
+F 3 "~" H 4600 8800 50  0001 C CNN
+	1    4600 8800
+	1    0    0    -1  
+$EndComp
+Text Notes 3300 2950 0    79   ~ 0
+Bit0 = Right\nBit1 = Left\nBit2 = Down\nBit3 = Up\nBit4 = Fire\n
+$EndSCHEMATC
